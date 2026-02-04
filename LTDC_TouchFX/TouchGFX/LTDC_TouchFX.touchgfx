@@ -1,0 +1,363 @@
+{
+  "Application": {
+    "Screens": [
+      {
+        "Name": "screen",
+        "CanvasBufferSize": 15360,
+        "Components": [
+          {
+            "Type": "Box",
+            "Name": "box1",
+            "Width": 1024,
+            "Height": 600,
+            "Color": {
+              "Red": 66,
+              "Green": 14,
+              "Blue": 14
+            }
+          },
+          {
+            "Type": "ToggleButton",
+            "Name": "toggleButton1",
+            "X": 907,
+            "Y": 36,
+            "Width": 96,
+            "Height": 38,
+            "Pressed": "__designer\\Dark_Togglebars_Toggle_small_button_On.png",
+            "Released": "__designer\\Dark_Togglebars_Toggle_small_button_Off.png",
+            "Clickable": true
+          },
+          {
+            "Type": "ToggleButton",
+            "Name": "toggleButton2",
+            "X": 907,
+            "Y": 107,
+            "Width": 96,
+            "Height": 38,
+            "Pressed": "__designer\\Dark_Togglebars_Toggle_small_button_On.png",
+            "Released": "__designer\\Dark_Togglebars_Toggle_small_button_Off.png"
+          },
+          {
+            "Type": "ToggleButton",
+            "Name": "toggleButton3",
+            "X": 907,
+            "Y": 174,
+            "Width": 96,
+            "Height": 38,
+            "Pressed": "__designer\\Dark_Togglebars_Toggle_small_button_On.png",
+            "Released": "__designer\\Dark_Togglebars_Toggle_small_button_Off.png"
+          },
+          {
+            "Type": "TextArea",
+            "Name": "textArea1",
+            "X": 378,
+            "Y": 24,
+            "Width": 268,
+            "Height": 25,
+            "TextId": "__SingleUse_Y5FB",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 245,
+              "Green": 229,
+              "Blue": 12
+            },
+            "AutoSize": true,
+            "Wildcard1": {
+              "TextId": "__SingleUse_BFX6",
+              "UseBuffer": true,
+              "BufferSize": 30
+            },
+            "Draggable": true
+          },
+          {
+            "Type": "BoxWithBorder",
+            "Name": "boxWithBorder1",
+            "Y": 80,
+            "Width": 886,
+            "Height": 509,
+            "BorderColor": {
+              "Red": 153,
+              "Green": 65,
+              "Blue": 18
+            },
+            "BorderSize": 5
+          },
+          {
+            "Type": "DynamicGraph",
+            "Name": "dynamicGraph1",
+            "X": 7,
+            "Y": 86,
+            "Width": 873,
+            "Height": 495,
+            "DataSeed": -1545177892,
+            "NumberOfValues": 151,
+            "MaxY": 500.0,
+            "Precision": "0.01",
+            "UseCustomVisibleDataPointRange": true,
+            "LastIndex": 159,
+            "MapDataPointIndexToCustomValue": true,
+            "InsertRandomValues": true,
+            "LabelSizeTop": 10,
+            "LabelSizeBottom": 30,
+            "LabelSizeLeft": 45,
+            "LabelSizeRight": 4,
+            "PaddingTop": 5,
+            "PaddingLeft": 3,
+            "GraphType": "GraphWrapClear",
+            "GraphDrawers": [
+              {
+                "Type": "LineDrawer",
+                "LineWidth": 2,
+                "Color": {
+                  "Red": 153,
+                  "Green": 62,
+                  "Blue": 12
+                }
+              }
+            ],
+            "XAxisGrid": {
+              "Type": "GraphGrid",
+              "Color": {
+                "Red": 126,
+                "Green": 136,
+                "Blue": 145
+              },
+              "Interval": 25.0,
+              "LineWidth": 1
+            },
+            "YAxisGrid": {
+              "Type": "GraphGrid",
+              "Color": {
+                "Red": 89,
+                "Green": 92,
+                "Blue": 73
+              },
+              "Interval": 100.0,
+              "LineWidth": 2
+            },
+            "MinorYAxisGrid": {
+              "Type": "GraphGrid",
+              "Color": {
+                "Red": 53,
+                "Green": 56,
+                "Blue": 54
+              },
+              "Interval": 10.0,
+              "LineWidth": 1
+            },
+            "YAxisLabel": {
+              "Type": "GraphLabel",
+              "Interval": 500.0,
+              "DecimalSeparator": "Point",
+              "TextColor": {
+                "Red": 245,
+                "Green": 206,
+                "Blue": 32
+              },
+              "TextId": "__SingleUse_Q1YW",
+              "TextRotation": "0",
+              "Position": "Left"
+            },
+            "MinorYAxisLabel": {
+              "Type": "GraphLabel",
+              "Interval": 100.0,
+              "DecimalSeparator": "Point",
+              "TextColor": {
+                "Red": 77,
+                "Green": 196,
+                "Blue": 22
+              },
+              "TextId": "__SingleUse_00YE",
+              "TextRotation": "0",
+              "Position": "Left"
+            }
+          },
+          {
+            "Type": "DynamicGraph",
+            "Name": "dynamicGraph2",
+            "X": 7,
+            "Y": 86,
+            "Width": 873,
+            "Height": 495,
+            "DataSeed": -1545177892,
+            "NumberOfValues": 151,
+            "MaxY": 500.0,
+            "Precision": "0.01",
+            "UseCustomVisibleDataPointRange": true,
+            "LastIndex": 159,
+            "MapDataPointIndexToCustomValue": true,
+            "InsertRandomValues": true,
+            "LabelSizeTop": 10,
+            "LabelSizeBottom": 30,
+            "LabelSizeLeft": 45,
+            "LabelSizeRight": 4,
+            "PaddingTop": 5,
+            "PaddingLeft": 3,
+            "GraphType": "GraphWrapClear",
+            "GraphDrawers": [
+              {
+                "Type": "LineDrawer",
+                "LineWidth": 2,
+                "Color": {
+                  "Red": 235,
+                  "Green": 205,
+                  "Blue": 35
+                }
+              }
+            ]
+          },
+          {
+            "Type": "DynamicGraph",
+            "Name": "dynamicGraph3",
+            "X": 7,
+            "Y": 86,
+            "Width": 873,
+            "Height": 495,
+            "DataSeed": -1545177892,
+            "NumberOfValues": 151,
+            "MaxY": 500.0,
+            "Precision": "0.01",
+            "UseCustomVisibleDataPointRange": true,
+            "LastIndex": 159,
+            "MapDataPointIndexToCustomValue": true,
+            "InsertRandomValues": true,
+            "LabelSizeTop": 10,
+            "LabelSizeBottom": 30,
+            "LabelSizeLeft": 45,
+            "LabelSizeRight": 4,
+            "PaddingTop": 5,
+            "PaddingLeft": 3,
+            "GraphType": "GraphWrapClear",
+            "GraphDrawers": [
+              {
+                "Type": "LineDrawer",
+                "LineWidth": 2,
+                "Color": {
+                  "Red": 12,
+                  "Green": 153,
+                  "Blue": 59
+                }
+              }
+            ]
+          },
+          {
+            "Type": "DynamicGraph",
+            "Name": "dynamicGraph4",
+            "X": 7,
+            "Y": 86,
+            "Width": 873,
+            "Height": 495,
+            "DataSeed": -1545177892,
+            "NumberOfValues": 151,
+            "MaxY": 500.0,
+            "Precision": "0.01",
+            "UseCustomVisibleDataPointRange": true,
+            "LastIndex": 159,
+            "MapDataPointIndexToCustomValue": true,
+            "InsertRandomValues": true,
+            "LabelSizeTop": 10,
+            "LabelSizeBottom": 30,
+            "LabelSizeLeft": 45,
+            "LabelSizeRight": 4,
+            "PaddingTop": 5,
+            "PaddingLeft": 3,
+            "GraphType": "GraphWrapClear",
+            "GraphDrawers": [
+              {
+                "Type": "LineDrawer",
+                "LineWidth": 2,
+                "Color": {
+                  "Red": 12,
+                  "Green": 33,
+                  "Blue": 153
+                }
+              }
+            ]
+          }
+        ],
+        "Interactions": [
+          {
+            "InteractionName": "SetLed1",
+            "Trigger": {
+              "Type": "TriggerClicked",
+              "TriggerComponent": "toggleButton1"
+            },
+            "Action": {
+              "Type": "ActionCustom",
+              "FunctionName": "SetLed1"
+            }
+          },
+          {
+            "InteractionName": "SetLed2",
+            "Trigger": {
+              "Type": "TriggerClicked",
+              "TriggerComponent": "toggleButton2"
+            },
+            "Action": {
+              "Type": "ActionCustom",
+              "FunctionName": "SetLed2"
+            }
+          },
+          {
+            "InteractionName": "SetLed3",
+            "Trigger": {
+              "Type": "TriggerClicked",
+              "TriggerComponent": "toggleButton3"
+            },
+            "Action": {
+              "Type": "ActionCustom",
+              "FunctionName": "SetLed3"
+            }
+          }
+        ]
+      }
+    ],
+    "CustomContainerDefinitions": [],
+    "Name": "LTDC_TouchFX",
+    "Resolution": {
+      "Width": 1024,
+      "Height": 600
+    },
+    "SelectedColorDepth": 16,
+    "StartupScreenName": "screen",
+    "SelectedStartupLanguage": "GB",
+    "Skin": "Blue",
+    "TouchGfxPath": "../Middlewares/ST/touchgfx",
+    "UIPath": ".",
+    "AvailableColorDepths": [
+      16
+    ],
+    "AvailableLCDs": {
+      "16": "LCD16bpp"
+    },
+    "AvailableSections": [
+      "ExtFlashSection",
+      "IntFlashSection"
+    ],
+    "AvailableResolutions": [
+      {
+        "Width": 1024,
+        "Height": 600
+      }
+    ],
+    "PhysicalButtons": [],
+    "FrameworkFeatures": {
+      "LCD16bpp": {
+        "Id": "LCD16bpp",
+        "IsEnabled": true
+      }
+    },
+    "GenerateAssetsCommand": "make -f simulator/gcc/Makefile assets -j8",
+    "PostGenerateCommand": "touchgfx update_project --project-file=simulator/msvs/Application.vcxproj",
+    "PostGenerateTargetCommand": "touchgfx update_project --project-file=../LTDC_TouchFX.ioc --platform=m7",
+    "CompileSimulatorCommand": "make -f simulator/gcc/Makefile -j8",
+    "RunSimulatorCommand": "build\\bin\\simulator.exe",
+    "LandscapeSkinX": 0,
+    "LandscapeSkinY": 0,
+    "PortraitSkinX": 0,
+    "PortraitSkinY": 0,
+    "DisplayOrientation": "Landscape",
+    "Family": "STM32H7"
+  },
+  "Version": "4.18.1"
+}
